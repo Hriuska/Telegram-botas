@@ -515,3 +515,6 @@ auto:2026-11-27 20:00 moteriški
 t:b79a8719f803
 f:1BrsPQZp8IwRHpQ0rK3uzdfzlGQuUcg9C
 f:1HkuKHs3LsLe8Dis1vX8bWXrK09jLrybm
+auto:2026-11-28 20:00 premium
+t:6885a6417f23
+f:1khbtC5Hp-32H7MRK0QJRpDBMwxN1l4MK
