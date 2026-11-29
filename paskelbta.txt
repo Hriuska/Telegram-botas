@@ -518,3 +518,9 @@ f:1HkuKHs3LsLe8Dis1vX8bWXrK09jLrybm
 auto:2026-11-28 20:00 premium
 t:6885a6417f23
 f:1khbtC5Hp-32H7MRK0QJRpDBMwxN1l4MK
+auto:2026-11-29 10:00 vyriški
+t:045402b2ff1f
+f:1yzMQrwwPspa1VCyqdaQtS3GbqnjBYp89
+f:1Gpatnj1VeCrxa3p7pkQXNeNVWQHvRUhb
+f:1hRfqGXUmJx8Jetqor5LYHz1vs1bPix1r
+f:1-80UQ97W1_dWJzxNaaYgTGv3VuOCk1QD
