@@ -533,3 +533,8 @@ f:16avTg-QNmQG9F_pVQQ-j04rngb1Z2_O9
 auto:2026-11-30 10:00 moteriški
 t:6dba71180fe6
 f:1ywQU-Kp_NkkupndWadiuuru8EnvPbFmR
+auto:2026-12-03 15:00 premium
+t:9c63d6e710d6
+f:1U4WEQfW0sb9_J5jPKx0ImRb9BgiuFz33
+f:1J17HVqx5oQL9G90KRac0Kb_7NB4oXCX7
+f:1HRvjrRMqk2zEBpHieZcsRvM6Y8j93WeX
