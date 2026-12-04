@@ -538,3 +538,9 @@ t:9c63d6e710d6
 f:1U4WEQfW0sb9_J5jPKx0ImRb9BgiuFz33
 f:1J17HVqx5oQL9G90KRac0Kb_7NB4oXCX7
 f:1HRvjrRMqk2zEBpHieZcsRvM6Y8j93WeX
+auto:2026-12-04 10:00 moteriški + rankinės ir avalynė
+t:1cddf00d1557
+f:1l96hg7Co6dZetyZSMNIYvW_0ZaWZYLUe
+f:1ap5Az14A6SjS3U1xji1s2zz35d1G1omv
+f:1ZY93Uz5_tiHBnhWNuIfMRWvaOB10stT6
+f:1Va7g7ZuV3fit8OKDsKa9vff76Z_YWjP0
