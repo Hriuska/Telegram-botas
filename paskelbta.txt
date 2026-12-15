@@ -553,3 +553,10 @@ f:1BnbhBUINIgRCpo21Gb1zihGMqS4q9ggj
 auto:2026-12-13 10:00 vyriški
 t:e7455acf1e0e
 f:1z6i6VZvnlxez8YVBiZ5aAryKSRDqGn8T
+auto:2026-12-15 15:00 moteriški + rankinės ir avalynė
+t:6a305f3028af
+f:1F3yukJKHojbHLXYFQmKG5cP0Mc7rgN4P
+f:10ZMwj7l1nAH6sP85Eudct0tUK6GRxxBn
+f:14VGL3_pAcOlPJBjuYclm-XDEACa4f0xb
+f:1C7Q3YEqnQTfEjWEHl98Qv3UikMn_0NkE
+f:1OXK71xnUlYlfLsvqqV2DOjNpZIW3D5DR
