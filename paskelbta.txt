@@ -569,3 +569,9 @@ f:1K4fohIF7eXtYJMbIrrDoeKo9A-amCSHw
 auto:2026-12-18 20:00 moteriški
 t:d6fdbb127238
 f:12RO-NvJQIXCRROrmoh14K2ZYvFOeesVJ
+auto:2026-12-19 10:00 mix
+t:933469372457
+f:1xcpQjx1fHWzPXCMlvTagakbuhNOImiDf
+f:1zrgbf8s5TRoVL1i69tsg0UfTq0tP_oip
+f:1DIPce4Sfsu53mzR81YNRBdX9ahw-n-bf
+f:1ciDsEU9Y2bOTnT4vP3_T_DCDFdiRXF7B
