@@ -590,3 +590,9 @@ f:1i0GmtLjhiA2TsSnQn8cDD8klHkdGZWM8
 f:1XL6z5sONuvIRgSbkFtQylI2VKWFUIygO
 auto:2026-12-20 15:00 duk
 t:f133e25cdbe4
+auto:2026-12-22 15:00 moteriški + rankinės ir avalynė
+t:fc10f782ff2a
+f:11tfusBkTxwDpEuvdJ5gwwlivj21LCjRb
+f:1zcC_Gy8i8fbUGunsqYZp4JiM0FjGz4GF
+f:1804lxRAUGGSeCP3uxi_o2RSunTZ4U2Id
+f:1kMfbX4qvIjvA4pFrXwhdX7HMbw5PdULD
